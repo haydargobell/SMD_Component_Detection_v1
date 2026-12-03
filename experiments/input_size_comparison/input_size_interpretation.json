@@ -1,0 +1,9 @@
+{
+  "highest_map50_95_input_size": 768,
+  "highest_map50_95": 0.6363225333826824,
+  "fastest_input_size": 512,
+  "fastest_pipeline_ms_per_image": 8.289954948718304,
+  "reference_640_map50_95": 0.6252000144453019,
+  "reference_640_pipeline_ms_per_image": 10.40178565128258,
+  "methodological_note": "The same trained YOLO11s checkpoint and the same held-out test split were evaluated at different inference input sizes. This is an inference-resolution sensitivity test, not a controlled retraining ablation."
+}

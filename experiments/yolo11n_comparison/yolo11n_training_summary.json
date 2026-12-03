@@ -1,0 +1,12 @@
+{
+  "model": "YOLO11n",
+  "initial_checkpoint": "yolo11n.pt",
+  "lr0": 0.0005,
+  "maximum_epochs": 100,
+  "epochs_completed": 73,
+  "best_epoch_by_val_map50_95": 48,
+  "best_validation_map50_95": 0.65704,
+  "best_validation_precision": 0.93235,
+  "best_validation_recall": 0.88653,
+  "best_validation_map50": 0.92928
+}

@@ -1,0 +1,14 @@
+{
+  "model": "YOLO11s",
+  "starting_checkpoint": "/content/drive/MyDrive/SMD_YOLO_Results/v6_yolo11s_baseline/weights/best.pt",
+  "lr0": 0.001,
+  "maximum_epochs": 100,
+  "epochs_completed_row_count": 44,
+  "first_epoch_label_in_results_csv": 1,
+  "last_epoch_label_in_results_csv": 44,
+  "best_epoch_label_in_results_csv": 19,
+  "best_validation_map50_95": 0.67014,
+  "best_validation_precision": 0.92491,
+  "best_validation_recall": 0.86557,
+  "best_validation_map50": 0.93503
+}

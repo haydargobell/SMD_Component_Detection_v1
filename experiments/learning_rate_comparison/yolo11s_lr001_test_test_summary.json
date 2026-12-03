@@ -1,0 +1,17 @@
+{
+  "model": "YOLO11s LR variant",
+  "lr0": 0.001,
+  "checkpoint_path": "/content/SMD_STAGE_17E2_YOLO11S_LR001/training/yolo11s_lr001_controlled/weights/best.pt",
+  "imgsz": 640,
+  "test_confidence_floor": 0.001,
+  "precision": 0.8861579857032241,
+  "recall": 0.8356001483461318,
+  "map50": 0.8894811520125513,
+  "map75": 0.7058489866514703,
+  "map50_95": 0.6157547538842567,
+  "parameters": 9415122,
+  "checkpoint_size_mb": 18.2919,
+  "preprocess_ms_per_image": 2.7638937128125316,
+  "inference_ms_per_image": 11.075359687189726,
+  "postprocess_ms_per_image": 2.3182484205020817
+}

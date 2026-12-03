@@ -1,0 +1,16 @@
+{
+  "model": "YOLO11s selected final",
+  "checkpoint_path": "/content/drive/MyDrive/SMD_YOLO_Results/v7_yolo11s_960_finetune/weights/best.pt",
+  "imgsz": 640,
+  "test_confidence_floor": 0.001,
+  "precision": 0.8814447935710404,
+  "recall": 0.8695218116858813,
+  "map50": 0.9180365912502811,
+  "map75": 0.6832135673535551,
+  "map50_95": 0.6252000144453019,
+  "parameters": 9415122,
+  "checkpoint_size_mb": 18.2902,
+  "preprocess_ms_per_image": 2.1593236923227104,
+  "inference_ms_per_image": 12.17406460512463,
+  "postprocess_ms_per_image": 6.855504820505769
+}

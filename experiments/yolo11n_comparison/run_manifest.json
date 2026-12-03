@@ -1,0 +1,14 @@
+{
+  "stage": "17E1",
+  "purpose": "Controlled YOLO11n versus selected YOLO11s comparison",
+  "dataset_version": 7,
+  "new_model": "yolo11n.pt",
+  "new_model_lr0": 0.0005,
+  "imgsz": 640,
+  "batch": 8,
+  "maximum_epochs": 100,
+  "patience": 25,
+  "seed": 42,
+  "test_confidence_floor": 0.001,
+  "later_lr_experiment_included": false
+}

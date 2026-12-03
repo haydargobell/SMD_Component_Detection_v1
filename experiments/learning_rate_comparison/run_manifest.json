@@ -1,0 +1,16 @@
+{
+  "stage": "17E2",
+  "purpose": "Controlled YOLO11s learning-rate comparison",
+  "dataset_version": 7,
+  "architecture": "YOLO11s",
+  "shared_starting_checkpoint": "/content/drive/MyDrive/SMD_YOLO_Results/v6_yolo11s_baseline/weights/best.pt",
+  "selected_final_lr0": 0.0005,
+  "new_variant_lr0": 0.001,
+  "imgsz": 640,
+  "batch": 8,
+  "maximum_epochs": 100,
+  "patience": 25,
+  "seed": 42,
+  "test_confidence_floor": 0.001,
+  "only_intended_training_difference": "lr0"
+}

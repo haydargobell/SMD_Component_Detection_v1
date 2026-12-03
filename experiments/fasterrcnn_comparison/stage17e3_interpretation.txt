@@ -1,0 +1,7 @@
+STAGE 17E3 OBJECTIVE INTERPRETATION
+===================================
+
+Under the common held-out test protocol, YOLO11s achieved equal or higher mAP@0.5:0.95 while also providing lower model-pipeline latency. Together with its established SAHI/NMS full-board workflow, these results support retaining YOLO11s as the final detector.
+
+Protocol limitation:
+This was a practical cross-family comparison on the same Roboflow Version 7 dataset, 640-pixel inputs, held-out test split, effective batch size, and Tesla T4 hardware budget. Architecture-specific training and post-processing differences mean that it is not a single-variable ablation.

@@ -1,0 +1,16 @@
+{
+  "model": "YOLO11n controlled",
+  "checkpoint_path": "/content/SMD_STAGE_17E1_YOLO11N/training/yolo11n_lr0005_controlled/weights/best.pt",
+  "imgsz": 640,
+  "test_confidence_floor": 0.001,
+  "precision": 0.8670126222671629,
+  "recall": 0.9056180871604337,
+  "map50": 0.9180012909391165,
+  "map75": 0.6610391692314291,
+  "map50_95": 0.6110699992329705,
+  "parameters": 2583322,
+  "checkpoint_size_mb": 5.2231,
+  "preprocess_ms_per_image": 3.1482572205137473,
+  "inference_ms_per_image": 5.324214282042633,
+  "postprocess_ms_per_image": 3.5065197179462233
+}

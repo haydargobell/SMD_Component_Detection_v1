@@ -1,0 +1,3 @@
+model,lr0,precision,recall,map50,map75,map50_95,parameters,checkpoint_size_mb,inference_ms_per_image,preprocess_ms_per_image,postprocess_ms_per_image,imgsz,test_confidence_floor,checkpoint_path
+YOLO11s LR variant,0.001,0.8861579857032241,0.8356001483461318,0.8894811520125513,0.7058489866514703,0.6157547538842567,9415122,18.2919,11.075359687189726,2.7638937128125316,2.3182484205020817,640,0.001,/content/SMD_STAGE_17E2_YOLO11S_LR001/training/yolo11s_lr001_controlled/weights/best.pt
+YOLO11s selected final,0.0005,0.8814447935710404,0.8695218116858813,0.9180365912502811,0.6832135673535551,0.6252000144453019,9415122,18.2902,10.706600302565231,4.226855938460899,2.2077748615442827,640,0.001,/content/drive/MyDrive/SMD_YOLO_Results/v7_yolo11s_960_finetune/weights/best.pt
