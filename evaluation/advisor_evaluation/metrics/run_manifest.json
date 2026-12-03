@@ -1,0 +1,26 @@
+{
+  "project": "SMD PCB Component Detection",
+  "dataset_version": 7,
+  "model_path_used": "/content/drive/MyDrive/SMD_YOLO_Results/v7_yolo11s_960_finetune/weights/best.pt",
+  "class_names": [
+    "Capacitor",
+    "IC",
+    "L_or_FB",
+    "Passive_Array",
+    "Res_Array",
+    "Resistor"
+  ],
+  "imgsz": 640,
+  "confidence_threshold": 0.45,
+  "iou_matching_threshold": 0.5,
+  "max_detections": 1000,
+  "device": "0",
+  "outputs": {
+    "class_counts": true,
+    "validation_confusion_matrix": true,
+    "test_confusion_matrix": true,
+    "error_analysis": true,
+    "copied_error_images": true,
+    "annotated_error_images": true
+  }
+}

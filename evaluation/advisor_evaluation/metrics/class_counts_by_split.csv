@@ -1,0 +1,7 @@
+class_id,class_name,test,train,validation,total
+0,Capacitor,973,19240,2006,22219
+1,IC,215,4333,444,4992
+2,L_or_FB,67,1923,178,2168
+3,Passive_Array,30,594,72,696
+4,Res_Array,30,627,74,731
+5,Resistor,972,18778,1906,21656

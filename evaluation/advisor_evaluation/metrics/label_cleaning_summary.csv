@@ -1,0 +1,4 @@
+split,label_files,polygon_rows_converted,invalid_rows_removed,duplicate_rows_removed
+train,4041,72,0,3
+valid,389,2,0,0
+test,195,4,0,0

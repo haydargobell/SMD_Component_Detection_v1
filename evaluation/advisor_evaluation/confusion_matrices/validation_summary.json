@@ -1,0 +1,12 @@
+{
+  "split": "val",
+  "imgsz": 640,
+  "confidence_threshold": 0.45,
+  "iou_threshold": 0.5,
+  "precision": 0.9243842105020649,
+  "recall": 0.8993698603381013,
+  "map50": 0.8867207087287828,
+  "map75": 0.7452321266933901,
+  "map50_95": 0.6303286564997761,
+  "save_dir": "/content/SMD_ADVISOR_EVALUATION/confusion_matrices/validation"
+}

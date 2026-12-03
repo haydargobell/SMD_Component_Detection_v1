@@ -1,0 +1,8 @@
+,Capacitor,IC,L_or_FB,Passive_Array,Res_Array,Resistor,Background
+Capacitor,904,0,8,0,0,1,60
+IC,1,201,0,0,0,0,13
+L_or_FB,8,0,52,0,0,1,6
+Passive_Array,0,0,0,23,4,0,3
+Res_Array,0,0,0,1,27,0,2
+Resistor,1,0,6,0,0,942,23
+Background,63,25,7,3,4,55,0

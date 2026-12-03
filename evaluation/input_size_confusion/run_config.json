@@ -1,0 +1,21 @@
+{
+  "stage": "18C",
+  "retraining": false,
+  "checkpoint": "/content/drive/MyDrive/SMD_YOLO_Results/v7_yolo11s_960_finetune/weights/best.pt",
+  "dataset_version": 7,
+  "split": "test",
+  "original_patch_size": 640,
+  "inference_sizes": [
+    640,
+    768,
+    960
+  ],
+  "confidence_threshold": 0.45,
+  "matching_iou_threshold": 0.5,
+  "prediction_nms_iou": 0.7,
+  "max_det": 1000,
+  "note": "768 and 960 are inference-time resize/letterbox tests of original 640x640 patches.",
+  "gpu": "Tesla T4",
+  "torch": "2.11.0+cu128",
+  "ultralytics": "8.4.95"
+}

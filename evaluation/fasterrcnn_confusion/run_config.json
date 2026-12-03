@@ -1,0 +1,27 @@
+{
+  "stage": "18B",
+  "task": "Faster R-CNN held-out test confusion matrix",
+  "retraining": false,
+  "model": "fasterrcnn_mobilenet_v3_large_fpn",
+  "checkpoint_best_epoch": 15,
+  "dataset_version": 7,
+  "split": "test",
+  "class_names": [
+    "Capacitor",
+    "IC",
+    "L_or_FB",
+    "Passive_Array",
+    "Res_Array",
+    "Resistor"
+  ],
+  "image_size": 640,
+  "confidence_threshold": 0.45,
+  "matching_iou_threshold": 0.5,
+  "nms_iou": 0.5,
+  "max_detections": 300,
+  "matrix_orientation": "rows=true class, columns=predicted class",
+  "normalization": "each true-class row sums to 1",
+  "torch_version": "2.11.0+cu128",
+  "torchvision_version": "0.26.0+cu128",
+  "gpu": "Tesla T4"
+}
