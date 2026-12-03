@@ -1,0 +1,35 @@
+# Rename this file to .gitignore in the root of the GitHub repository.
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Raw datasets, exports, large temporary experiment archives
+datasets/
+data/
+raw_data/
+runs/
+wandb/
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# Editor/system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
